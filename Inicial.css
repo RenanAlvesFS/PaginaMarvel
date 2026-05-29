@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: linear-gradient(270deg, #000, #300000, #000);
+  background-size: 600% 600%;
+  animation: fundo 10s ease infinite;
+  color: white;
+}
+
+@keyframes fundo {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+nav {
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: red;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.Topo a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+}
+
+.logo {
+  width: 200px;
+  display: block;
+  margin: 120px auto 20px;
+  animation: flutuar 3s ease-in-out infinite;
+}
+
+@keyframes flutuar {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.Formato {
+  width: 90%;
+  max-width: 800px;
+  height: 400px;
+  margin: auto;
+  overflow: hidden;
+  border-radius: 20px;
+}
+
+.Carrosel {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  animation: slide 16s infinite;
+}
+
+.Carrosel img {
+  min-width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+@keyframes slide {
+  0% {
+    transform: translateX(0%);
+  }
+  20% {
+    transform: translateX(0%);
+  }
+
+  25% {
+    transform: translateX(-100%);
+  }
+  45% {
+    transform: translateX(-100%);
+  }
+
+  50% {
+    transform: translateX(-200%);
+  }
+  70% {
+    transform: translateX(-200%);
+  }
+
+  75% {
+    transform: translateX(-300%);
+  }
+  100% {
+    transform: translateX(-300%);
+  }
+}
+
+.titulo-secao {
+  text-align: center;
+  color: red;
+  font-size: 30px;
+  animation: piscar 2s infinite;
+}
+
+@keyframes piscar {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+.container-cards {
+  text-align: center;
+}
+
+.card-filme {
+  display: inline-block;
+  width: 200px;
+  margin: 10px;
+  background: #111;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: 0.3s;
+}
+
+.card-filme img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.card-filme:hover {
+  transform: scale(1.1);
+}
+
+.OndeAssistir {
+  text-align: center;
+  margin: 50px;
+}
+
+.stream {
+  width: 200px;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
